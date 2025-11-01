@@ -1,0 +1,1 @@
+export { WhyJoelisaSection } from './WhyJoelisaSection';

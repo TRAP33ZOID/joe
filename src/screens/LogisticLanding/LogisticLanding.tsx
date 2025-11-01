@@ -2,34 +2,39 @@ import React from "react";
 import { HeroSection } from "./sections/HeroSection";
 import { EcoLogisticsSection } from "./sections/EcoLogisticsSection";
 import { FooterSection } from "./sections/FooterSection";
-import { LogisticsSection } from "./sections/LogisticsSection";
-import { QuestionsSection } from "./sections/QuestionsSection";
-import { RealTimeTrackingSection } from "./sections/RealTimeTrackingSection";
-import { SmartLogisticsSection } from "./sections/SmartLogisticsSection";
+import { IndustriesSection } from "./sections/IndustriesSection";
+import { ServicesListSection } from "./sections/ServicesListSection";
+import { FAQSection } from "./sections/FAQSection";
 import { TailoredSolutionsSection } from "./sections/TailoredSolutionsSection";
-import { TrustedPartnerSection } from "./sections/TrustedPartnerSection";
+import { WhoWeAreSection } from "./sections/WhoWeAreSection";
 import { TeamsSection } from "./sections/TeamsSection";
+import { VisionMissionSection } from "./sections/VisionMissionSection";
+import { WhyJoelisaSection } from "./sections/WhyJoelisaSection";
+import { WhatSetsUsApartSection } from "./sections/WhatSetsUsApartSection";
 
 export const LogisticLanding = (): JSX.Element => {
   return (
     <div
-      className="flex flex-col bg-white"
+      className="flex flex-col bg-white overflow-x-hidden w-full"
       data-model-id="1:3"
+      style={{ maxWidth: '100vw' }}
     >
       <HeroSection />
       <div id="services">
-        <TrustedPartnerSection />
-        <SmartLogisticsSection />
+        <WhoWeAreSection />
+        <VisionMissionSection />
         <TailoredSolutionsSection />
-        <LogisticsSection />
+        <IndustriesSection />
       </div>
       <div id="company">
-        <QuestionsSection />
+        <ServicesListSection />
+        <WhyJoelisaSection />
+        <WhatSetsUsApartSection />
         <TeamsSection />
       </div>
       <div id="features">
         <EcoLogisticsSection />
-        <RealTimeTrackingSection />
+        <FAQSection />
       </div>
       <div id="contact">
         <FooterSection />

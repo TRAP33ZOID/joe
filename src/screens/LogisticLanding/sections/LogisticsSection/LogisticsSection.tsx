@@ -1,13 +1,19 @@
 import React from "react";
 import { Card, CardContent } from "../../../../components/ui/card";
-import { ShoppingCart, Car, Heart, Factory } from "lucide-react";
+import { ShoppingCart, Car, Heart, Factory, Leaf, Bus, GraduationCap, TramFront } from "lucide-react";
 
 const industryData = [
   {
     icon: ShoppingCart,
-    title: "E-Commerce",
+    title: "Retail & E-Commerce",
     description:
       "Fast, flexible delivery that keeps your customers smiling and your stock moving",
+  },
+  {
+    icon: Factory,
+    title: "Manufacturing",
+    description:
+      "End-to-end logistics for the transportation of raw materials and finished products",
   },
   {
     icon: Car,
@@ -22,10 +28,34 @@ const industryData = [
       "Safe and timely deliveries of sensitive medical equipment and pharmaceuticals",
   },
   {
-    icon: Factory,
-    title: "Manufacturing & More",
+    icon: Leaf,
+    title: "Renewable Energy",
     description:
-      "End-to-end logistics for the transportation of raw materials and finished products",
+      "Specialized logistics for sustainable energy equipment and materials",
+  },
+  {
+    icon: Bus,
+    title: "Private Transportation",
+    description:
+      "Fleet management and dispatch solutions for private bus operators",
+  },
+  {
+    icon: GraduationCap,
+    title: "School Boards",
+    description:
+      "Safe and reliable transportation solutions for student transport services",
+  },
+  {
+    icon: TramFront,
+    title: "Shuttle Services",
+    description:
+      "Efficient route planning and tracking for employee and airport shuttles",
+  },
+  {
+    icon: Bus,
+    title: "Charter Bus Operators",
+    description:
+      "Complete technology solutions for charter bus operations and bookings",
   },
 ];
 
@@ -34,10 +64,10 @@ export const LogisticsSection = (): JSX.Element => {
     <section className="relative w-full bg-white py-16 md:py-20 lg:py-24 px-4 md:px-8">
       <div className="max-w-7xl mx-auto">
         <h2 className="mb-12 md:mb-16 lg:mb-20 [font-family:'Anton',Helvetica] font-normal text-[#373d46] text-3xl md:text-4xl lg:text-5xl text-center tracking-[0.80px] leading-tight lg:leading-[90px]">
-          Smart Logistics for Every Industry
+          Industries We Serve
         </h2>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6">
           {industryData.map((industry, index) => {
             const IconComponent = industry.icon;
             return (

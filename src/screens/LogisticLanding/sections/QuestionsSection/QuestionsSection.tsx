@@ -4,28 +4,23 @@ import { Separator } from "../../../../components/ui/separator";
 const services = [
   {
     number: "001",
-    title: "Freight forwarding",
-    description: "Fast and cost-effective transport",
+    title: "Express Delivery & Last-Mile Services",
+    description: "Time-sensitive deliveries with live tracking & AI-optimized routes, including rush, same-day, overnight, and cross-border shipping.",
   },
   {
     number: "002",
-    title: "Warehousing",
-    description: "Organized, efficient storage",
+    title: "Fleet & Private Transportation Solutions",
+    description: "Real-time GPS tracking, dispatch automation, user-friendly mobile apps with e-ticketing and QR boarding, ideal for private bus operators and charter services.",
   },
   {
     number: "003",
-    title: "Customs clearance",
-    description: "Smooth international processing",
+    title: "Smart Freight & Cargo Logistics",
+    description: "Worldwide freight forwarding service with full & less-than-container load options and tailored forwarding solutions.",
   },
   {
     number: "004",
-    title: "Last-mile delivery",
-    description: "Fast delivery to customers",
-  },
-  {
-    number: "005",
-    title: "Supply chain consulting",
-    description: "Optimized logistics strategies",
+    title: "Medical Logistics Support",
+    description: "Rapid, secure transport of lab tests, equipment & organs with high-priority, temperature-controlled handling.",
   },
 ];
 
@@ -35,7 +30,7 @@ export const QuestionsSection = (): JSX.Element => {
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 max-w-7xl mx-auto">
         <div className="flex flex-col gap-6 lg:gap-8">
           <h2 className="[font-family:'Anton',Helvetica] font-normal text-[#373d46] text-3xl md:text-4xl lg:text-5xl tracking-[0.80px] leading-tight lg:leading-[90px] max-w-lg lg:max-w-xl">
-            Tailored solutions for your needs
+            What We Offer
           </h2>
 
           <img

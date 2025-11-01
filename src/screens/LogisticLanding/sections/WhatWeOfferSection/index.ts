@@ -1,0 +1,1 @@
+export { WhatWeOfferSection } from './WhatWeOfferSection';

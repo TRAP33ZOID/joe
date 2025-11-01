@@ -35,7 +35,7 @@ const faqData = [
   },
 ];
 
-export const RealTimeTrackingSection = (): JSX.Element => {
+export const FAQSection = (): JSX.Element => {
   const defaultValue = faqData
     .filter((item) => item.defaultOpen)
     .map((item) => item.id);

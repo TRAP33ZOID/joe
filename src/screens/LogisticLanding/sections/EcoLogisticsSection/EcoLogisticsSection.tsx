@@ -19,13 +19,22 @@ export const EcoLogisticsSection = (): JSX.Element => {
               Your trusted partner, Anywhere in the world
             </h2>
 
-            <p className="[font-family:'Inter',Helvetica] font-normal text-[#686e75] text-base md:text-lg lg:text-xl tracking-[-0.25px] leading-relaxed">
-              We don&apos;t just move products — we move toward a greener
-              future. Our eco-friendly solutions help reduce your carbon
-              footprint with optimized routes, energy-efficient vehicles, and
-              sustainable warehousing. Better for the planet, better for your
-              brand
-            </p>
+            <div className="[font-family:'Inter',Helvetica] font-normal text-[#686e75] text-lg md:text-xl tracking-[-0.25px] leading-relaxed space-y-6">
+              <p className="flex items-start gap-3">
+                <span className="text-[#1e5ba8] text-xl flex-shrink-0">●</span>
+                <span>We treat your business like our own, tailoring every solution to your goals.</span>
+              </p>
+              
+              <p className="flex items-start gap-3">
+                <span className="text-[#1e5ba8] text-xl flex-shrink-0">●</span>
+                <span>We believe in partnership, not just service.</span>
+              </p>
+              
+              <p className="flex items-start gap-3">
+                <span className="text-[#1e5ba8] text-xl flex-shrink-0">●</span>
+                <span>We're always innovating, so you can always stay ahead.</span>
+              </p>
+            </div>
           </div>
         </div>
       </div>
