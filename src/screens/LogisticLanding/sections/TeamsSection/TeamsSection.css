@@ -1,0 +1,121 @@
+.teams-section {
+  padding: 80px 5%;
+  background: #ffffff;
+}
+
+.teams-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.teams-subtitle {
+  font-family: 'Inter', Helvetica;
+  font-size: 1rem;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 16px;
+  color: #2563eb;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.teams-title {
+  font-family: 'Anton', Helvetica;
+  font-weight: 400;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  text-align: center;
+  margin-bottom: 24px;
+  color: #373d46;
+  line-height: 1.2;
+  letter-spacing: 0.80px;
+}
+
+.teams-description {
+  font-family: 'Inter', Helvetica;
+  font-size: 1.125rem;
+  font-weight: 400;
+  text-align: center;
+  margin: 0 auto 60px;
+  color: #686e75;
+  max-width: 900px;
+  line-height: 1.7;
+  letter-spacing: -0.25px;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  justify-items: center;
+}
+
+.team-card {
+  background: white;
+  border-radius: 12px;
+  padding: 0;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  overflow: hidden;
+  width: 100%;
+  max-width: 300px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.team-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.team-image-wrapper {
+  width: 100%;
+  height: 300px;
+  overflow: hidden;
+  background: #000;
+}
+
+.team-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+.team-name {
+  font-family: 'Inter', Helvetica;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #373d46;
+  margin: 20px 0 8px;
+  padding: 0 20px;
+  letter-spacing: -0.25px;
+}
+
+.team-role {
+  font-family: 'Inter', Helvetica;
+  font-size: 0.95rem;
+  font-weight: 400;
+  color: #686e75;
+  margin: 0 0 20px;
+  padding: 0 20px;
+  line-height: 1.4;
+}
+
+@media (max-width: 768px) {
+  .teams-section {
+    padding: 60px 5%;
+  }
+
+  .teams-title {
+    margin-bottom: 40px;
+  }
+
+  .team-grid {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+  }
+
+  .team-image-wrapper {
+    height: 250px;
+  }
+}
